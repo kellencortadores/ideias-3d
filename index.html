@@ -1,387 +1,253 @@
 <!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
-    <link rel="icon" href="data:," />
-    <title>Página de Teste Simples</title>
-    <style>
-      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
-      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Ideias 3D — Kellen Cortadores Personalizados</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fdf8ff; --bg2:#fff7ed; --card:#ffffff; --ink:#2e1a33; --muted:#6b5a70; --line:#efe3f3;
+  --purple:#7c3aed; --purple-dark:#5b21b6; --pink:#ec4899; --coral:#ff6b6b; --teal:#0d9488; --amber:#d97706; --green:#15803d;
+  --chip:#f3e8ff; --shadow:0 10px 30px rgba(124,58,237,.10);
+  --radius:22px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#17101d; --bg2:#1f1626; --card:#241a2e; --ink:#f8f0ff; --muted:#cbb8d6; --line:#3a2b47; --chip:#352447; --shadow:0 10px 30px rgba(0,0,0,.35); }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;font-family:"Nunito",system-ui,sans-serif;background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);color:var(--ink);padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));line-height:1.55;overflow-x:clip;max-width:100vw}
+img,svg{max-width:100%}
+.wrap{overflow-x:clip}
+a{color:inherit}
+button,[role="button"],input{ min-height:44px }
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px 48px}
 
-      :root {
-        --bg: #eef2f5;
-        --surface: #ffffff;
-        --surface-2: #e6edf2;
-        --ink: #132033;
-        --muted: #5b6b7f;
-        --line: #d3dde6;
-        --accent: #0b6e4f;
-        --accent-ink: #ffffff;
-        --accent-soft: #d9f0e6;
-        --warm: #e85d3f;
-        --warm-soft: #fde8e2;
-        --blue: #2563eb;
-        --blue-soft: #dbeafe;
-        --shadow: 0 10px 30px rgba(19,32,51,.08);
-        --radius: 20px;
-      }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #0c1420;
-          --surface: #152233;
-          --surface-2: #1c2f47;
-          --ink: #eef4fa;
-          --muted: #9db0c4;
-          --line: #2a3f57;
-          --accent: #2fbf8f;
-          --accent-ink: #06281c;
-          --accent-soft: #123a2d;
-          --warm: #ff8a6b;
-          --warm-soft: #3d231c;
-          --blue: #7aa7ff;
-          --blue-soft: #1e335e;
-          --shadow: 0 10px 30px rgba(0,0,0,.35);
-        }
-      }
+/* HERO */
+.hero{padding:36px 0 8px;text-align:center}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:800;letter-spacing:.02em;color:var(--purple);box-shadow:var(--shadow);max-width:100%;flex-wrap:wrap;justify-content:center;text-align:center}
+@media(max-width:480px){.badge{font-size:11px;padding:7px 10px}.hero h1{font-size:40px}.stats{gap:8px}.stat{min-width:0;flex:1;padding:10px 8px}.toolbar{top:8px}.chip{font-size:13px;padding:8px 11px}}
+.badge i{width:8px;height:8px;background:#22c55e;border-radius:50%;display:block}
+.hero h1{font-family:"Baloo 2",cursive;font-size:clamp(38px,7vw,64px);line-height:.95;margin:18px 0 10px;letter-spacing:-.02em}
+.hero h1 span{background:linear-gradient(90deg,var(--purple),var(--pink),#f59e0b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:620px;margin:0 auto;color:var(--muted);font-size:18px}
+.hero p strong{color:var(--ink)}
+.stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:20px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 16px;min-width:110px}
+.stat b{font-family:"Baloo 2";font-size:22px;display:block;line-height:1}
+.stat span{font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
 
-      * { box-sizing: border-box; }
-      html { scroll-behavior: smooth; }
-      body {
-        margin: 0;
-        background: var(--bg);
-        color: var(--ink);
-        font-family: ui-sans-system, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        line-height: 1.55;
-        -webkit-font-smoothing: antialiased;
-      }
-      a { color: var(--blue); }
+/* TOOLBAR */
+.toolbar{position:sticky;top:12px;z-index:20;background:color-mix(in srgb,var(--card) 92%, transparent);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px;padding:12px;box-shadow:var(--shadow);margin:28px 0 8px}
+.search{position:relative}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);opacity:.55}
+.search input{width:100%;padding:12px 16px 12px 44px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-weight:600;outline:none}
+.search input:focus{border-color:var(--purple)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.chip{border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:999px;font-weight:800;font-size:14px;cursor:pointer}
+.chip.active{background:var(--purple);color:#fff;border-color:var(--purple)}
+.result-line{font-size:14px;color:var(--muted);font-weight:700;margin:14px 2px 0}
+.result-line b{color:var(--ink)}
 
-      .wrap {
-        max-width: 880px;
-        margin: 0 auto;
-        padding: 28px 20px 48px;
-      }
+/* GRID */
+.grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:14px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:960px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 12px rgba(0,0,0,.04);transition:transform .18s, box-shadow .18s;text-decoration:none}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.card-top{height:118px;display:flex;align-items:flex-end;justify-content:space-between;padding:14px;position:relative;overflow:hidden}
+.card-top::after{content:"";position:absolute;inset:0;background:radial-gradient(220px 120px at 20% 0%,rgba(255,255,255,.45),transparent 60%)}
+.num{font-family:"Baloo 2";font-size:42px;line-height:1;color:rgba(255,255,255,.95);font-weight:800;position:relative;z-index:1}
+.cat{position:relative;z-index:1;background:rgba(255,255,255,.92);color:#1f2937;font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;padding:6px 9px;border-radius:999px}
+.c1{background:linear-gradient(135deg,#a78bfa,#ec4899)} .c2{background:linear-gradient(135deg,#f59e0b,#ef4444)} .c3{background:linear-gradient(135deg,#38bdf8,#818cf8)} .c4{background:linear-gradient(135deg,#475569,#0f766e)} .c5{background:linear-gradient(135deg,#facc15,#f97316)} .c6{background:linear-gradient(135deg,#991b1b,#d97706)} .c7{background:linear-gradient(135deg,#dc2626,#16a34a)} .c8{background:linear-gradient(135deg,#7c3aed,#2563eb)} .c9{background:linear-gradient(135deg,#ef4444,#f59e0b)} .c10{background:linear-gradient(135deg,#15803d,#dc2626)} .c11{background:linear-gradient(135deg,#0ea5e9,#7c3aed)} .c12{background:linear-gradient(135deg,#eab308,#ec4899)} .c13{background:linear-gradient(135deg,#06b6d4,#a855f7)} .c14{background:linear-gradient(135deg,#2563eb,#06b6d4)}
+.card-body{padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h2{font-family:"Baloo 2";font-size:20px;line-height:1.15;margin:0}
+.card-body p{margin:0;color:var(--muted);font-size:15px;flex:1}
+.creator{font-size:13.5px;background:var(--chip);border-radius:10px;padding:9px 11px;line-height:1.35}
+.creator span{display:block;font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:2px}
+.open{display:flex;align-items:center;justify-content:space-between;font-weight:900;color:var(--purple);margin-top:4px}
+.open span:last-child{width:34px;height:34px;border-radius:50%;background:var(--purple);color:#fff;display:grid;place-items:center;font-size:18px}
+.empty{display:none;text-align:center;padding:36px 16px;background:var(--card);border:1.5px dashed var(--line);border-radius:18px;margin-top:16px}
+.empty.show{display:block}
 
-      /* Hero */
-      .hero {
-        padding: 36px 0 8px;
-      }
-      .status {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        background: var(--accent-soft);
-        color: var(--accent);
-        font-weight: 700;
-        font-size: .875rem;
-        padding: 7px 14px 7px 10px;
-        border-radius: 999px;
-        letter-spacing: .01em;
-      }
-      .dot {
-        width: 10px; height: 10px; border-radius: 50%;
-        background: var(--accent);
-        box-shadow: 0 0 0 0 rgba(11,110,79,.35);
-        animation: pulse 2s infinite;
-        flex: none;
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .dot { animation: none; }
-        html { scroll-behavior: auto; }
-      }
-      @keyframes pulse {
-        0% { box-shadow: 0 0 0 0 rgba(11,110,79,.30); }
-        70% { box-shadow: 0 0 0 8px rgba(11,110,79,0); }
-        100% { box-shadow: 0 0 0 0 rgba(11,110,79,0); }
-      }
-      h1 {
-        font-family: Georgia, "Times New Roman", serif;
-        font-weight: 700;
-        font-size: clamp(2.4rem, 6vw, 3.6rem);
-        line-height: 1.05;
-        letter-spacing: -.02em;
-        margin: 20px 0 14px;
-      }
-      h1 em {
-        font-style: italic;
-        color: var(--accent);
-      }
-      .lead {
-        font-size: 1.125rem;
-        color: var(--muted);
-        max-width: 56ch;
-        margin: 0;
-      }
-      .lead strong { color: var(--ink); }
-
-      /* Clock bar */
-      .clockbar {
-        margin-top: 28px;
-        background: var(--ink);
-        color: var(--bg);
-        border-radius: var(--radius);
-        padding: 20px 22px;
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px 28px;
-        align-items: baseline;
-        justify-content: space-between;
-      }
-      @media (prefers-color-scheme: dark) {
-        .clockbar { background: var(--surface-2); color: var(--ink); }
-      }
-      .clockbar .label { font-size: .85rem; opacity: .75; text-transform: uppercase; letter-spacing: .08em; font-weight: 600; }
-      .clockbar .time { font-size: 1.75rem; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
-      .clockbar .date { font-size: .95rem; opacity: .85; }
-
-      /* Playground */
-      section { margin-top: 36px; }
-      h2 {
-        font-family: Georgia, "Times New Roman", serif;
-        font-size: 1.5rem;
-        margin: 0 0 6px;
-        letter-spacing: -.01em;
-      }
-      .section-sub { color: var(--muted); margin: 0 0 18px; font-size: .98rem; }
-
-      .grid {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 16px;
-      }
-      @media (max-width: 620px) {
-        .grid { grid-template-columns: 1fr; }
-      }
-      .card {
-        background: var(--surface);
-        border: 1px solid var(--line);
-        border-radius: var(--radius);
-        padding: 22px;
-        box-shadow: var(--shadow);
-      }
-      .card h3 { margin: 0 0 6px; font-size: 1.05rem; }
-      .card p { margin: 0 0 16px; color: var(--muted); font-size: .95rem; }
-
-      .big-number {
-        font-size: 3rem;
-        font-weight: 800;
-        line-height: 1;
-        letter-spacing: -.03em;
-        font-variant-numeric: tabular-nums;
-        margin: 4px 0 16px;
-      }
-      .btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
-      button {
-        appearance: none;
-        border: 0;
-        cursor: pointer;
-        font: inherit;
-        font-weight: 700;
-        font-size: .95rem;
-        padding: 10px 18px;
-        border-radius: 999px;
-        min-height: 44px;
-        transition: transform .12s ease, background .15s ease, opacity .15s ease;
-      }
-      button:active { transform: scale(.97); }
-      button:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
-      .btn-primary { background: var(--accent); color: var(--accent-ink); }
-      @media (prefers-color-scheme: light) { .btn-primary { color: #fff; } }
-      .btn-ghost { background: var(--surface-2); color: var(--ink); }
-      .btn-warm { background: var(--warm); color: #fff; }
-      @media (prefers-color-scheme: dark) { .btn-warm { color: #2a120b; } }
-
-      .swatches { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
-      .swatch {
-        width: 44px; height: 44px; min-height: 44px;
-        border-radius: 50%;
-        padding: 0;
-        border: 3px solid transparent;
-      }
-      .swatch[aria-pressed="true"] { border-color: var(--ink); }
-      .swatch:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
-
-      .greeting-box {
-        background: var(--surface-2);
-        border-radius: 14px;
-        padding: 16px 18px;
-        font-size: 1.05rem;
-        font-weight: 600;
-        min-height: 58px;
-        display: flex; align-items: center;
-        margin-bottom: 16px;
-        transition: background .25s ease;
-      }
-
-      /* Checklist visual */
-      .checks {
-        list-style: none;
-        margin: 0; padding: 0;
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 16px;
-      }
-      @media (max-width: 620px) { .checks { grid-template-columns: 1fr; } }
-      .check-item {
-        background: var(--surface);
-        border: 1px solid var(--line);
-        border-radius: var(--radius);
-        padding: 20px;
-        box-shadow: var(--shadow);
-      }
-      .check-icon {
-        width: 40px; height: 40px; border-radius: 12px;
-        display: grid; place-items: center;
-        font-weight: 800; font-size: 1.1rem;
-        margin-bottom: 12px;
-      }
-      .check-item:nth-child(1) .check-icon { background: var(--warm-soft); color: var(--warm); }
-      .check-item:nth-child(2) .check-icon { background: var(--blue-soft); color: var(--blue); }
-      .check-item:nth-child(3) .check-icon { background: var(--accent-soft); color: var(--accent); }
-      .check-item strong { display: block; margin-bottom: 4px; }
-      .check-item span { color: var(--muted); font-size: .92rem; display: block; }
-      .check-item .ok { color: var(--accent); font-weight: 700; font-size: .82rem; margin-top: 10px; display: inline-block; }
-
-      footer {
-        margin-top: 44px;
-        padding-top: 20px;
-        border-top: 1px solid var(--line);
-        color: var(--muted);
-        font-size: .9rem;
-        display: flex; flex-wrap: wrap; gap: 6px 16px; justify-content: space-between;
-      }
-    </style>
-  </head>
-  <body>
-    <div class="wrap">
-      <header class="hero">
-        <span class="status"><span class="dot" aria-hidden="true"></span> Tudo funcionando</span>
-        <h1>Página de teste <em>simples</em> — e no ar.</h1>
-        <p class="lead">Olá, <strong>Cortadores</strong>! Se você está lendo isto, a página carregou direitinho. Abaixo tem uns botões para você apertar e confirmar que o clique, as cores e o relógio também respondem.</p>
-
-        <div class="clockbar" aria-live="off">
-          <div>
-            <div class="label">Hora agora</div>
-            <div class="time" id="clock">--:--:--</div>
-          </div>
-          <div class="date" id="dateLine">Carregando data…</div>
-        </div>
-      </header>
-
-      <section aria-labelledby="testar">
-        <h2 id="testar">Testa aí</h2>
-        <p class="section-sub">Três coisinhas rápidas para provar que a página não é só texto parado.</p>
-
-        <div class="grid">
-          <div class="card">
-            <h3>Contador de cliques</h3>
-            <p>Cada toque no botão soma um. Zera quando quiser.</p>
-            <div class="big-number" id="count">0</div>
-            <div class="btn-row">
-              <button class="btn-primary" id="btnCount" type="button">Clicar +1</button>
-              <button class="btn-ghost" id="btnReset" type="button">Zerar</button>
-            </div>
-          </div>
-
-          <div class="card">
-            <h3>Mensagem e cor</h3>
-            <p>Troca a saudação e pinta a caixinha da cor que você escolher.</p>
-            <div class="greeting-box" id="greetingBox">Olá! 👋 Toque em “Nova mensagem”.</div>
-            <div class="swatches" role="group" aria-label="Escolher cor da caixa">
-              <button class="swatch" type="button" data-color="var(--surface-2)" style="background:var(--surface-2); border-color:var(--line)" aria-pressed="true" aria-label="Cor neutra"></button>
-              <button class="swatch" type="button" data-color="var(--accent-soft)" style="background:#2fbf8f" aria-pressed="false" aria-label="Verde"></button>
-              <button class="swatch" type="button" data-color="var(--warm-soft)" style="background:#e85d3f" aria-pressed="false" aria-label="Coral"></button>
-              <button class="swatch" type="button" data-color="var(--blue-soft)" style="background:#2563eb" aria-pressed="false" aria-label="Azul"></button>
-            </div>
-            <div class="btn-row">
-              <button class="btn-warm" id="btnGreeting" type="button">Nova mensagem</button>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section aria-labelledby="oque">
-        <h2 id="oque">O que esta página confirma</h2>
-        <p class="section-sub">O básico de qualquer página que a gente fizer daqui para frente.</p>
-        <ul class="checks">
-          <li class="check-item">
-            <div class="check-icon" aria-hidden="true">&lt;/&gt;</div>
-            <strong>HTML</strong>
-            <span>A estrutura e o texto aparecem na tela, em português e sem erro.</span>
-            <span class="ok">✓ OK</span>
-          </li>
-          <li class="check-item">
-            <div class="check-icon" aria-hidden="true">#</div>
-            <strong>CSS</strong>
-            <span>Cores, espaçamento e layout se adaptam ao celular e ao computador — e ao modo claro ou escuro do aparelho.</span>
-            <span class="ok">✓ OK</span>
-          </li>
-          <li class="check-item">
-            <div class="check-icon" aria-hidden="true">{ }</div>
-            <strong>JavaScript</strong>
-            <span>O relógio anda sozinho e os botões acima respondem ao toque.</span>
-            <span class="ok">✓ OK</span>
-          </li>
-        </ul>
-      </section>
-
-      <footer>
-        <span>Página de teste simples · Feita para a Cortadores</span>
-        <span id="footerMsg">Se tudo respondeu, o teste passou.</span>
-      </footer>
+/* HOW + FOOTER */
+.how{margin-top:28px;background:var(--ink);color:#fff;border-radius:22px;padding:22px;display:grid;gap:14px}
+@media(min-width:700px){.how{grid-template-columns:1.2fr .8fr;align-items:center}}
+.how h3{font-family:"Baloo 2";font-size:24px;margin:0 0 6px;line-height:1.1}
+.how p{margin:0;opacity:.85}
+.insta{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#fff;color:#111827;text-decoration:none;font-weight:900;padding:14px 18px;border-radius:999px;text-align:center}
+footer{margin-top:22px;text-align:center;color:var(--muted);font-size:13.5px;line-height:1.6;padding:0 8px}
+footer a{color:var(--purple);font-weight:800}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="badge"><i></i> KELLEN CORTADORES PERSONALIZADOS</div>
+    <h1>Ideias 3D<br><span>guardadas com carinho</span></h1>
+    <p>Aqui estão <strong>todas as ideias de impressão 3D</strong> guardadas. É só clicar em uma para abrir a página dela e ver os detalhes, a inspiração e quem criou.</p>
+    <div class="stats">
+      <div class="stat"><b id="totalCount">14</b><span>ideias</span></div>
+      <div class="stat"><b>11</b><span>criadores</span></div>
+      <div class="stat"><b>1</b><span>índice só</span></div>
     </div>
+  </header>
 
-    <script>
-      // Relógio ao vivo
-      var clockEl = document.getElementById('clock');
-      var dateEl = document.getElementById('dateLine');
-      function tick() {
-        var now = new Date();
-        clockEl.textContent = now.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
-        dateEl.textContent = now.toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
-      }
-      tick();
-      setInterval(tick, 1000);
+  <div class="toolbar">
+    <label class="search">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input id="search" type="search" placeholder="Buscar por nome, tema ou criador… ex: Natal, bebê, Ana Teodoro" autocomplete="off">
+    </label>
+    <div class="filters" id="filters">
+      <button class="chip active" data-filter="all">Todas</button>
+      <button class="chip" data-filter="natal">🎄 Natal</button>
+      <button class="chip" data-filter="escola">✏️ Escola</button>
+      <button class="chip" data-filter="organizador">🧺 Organizadores</button>
+      <button class="chip" data-filter="bebe">👶 Bebê & Infantil</button>
+      <button class="chip" data-filter="religioso">✨ Religioso</button>
+      <button class="chip" data-filter="ferramenta">🛠️ Ferramentas & STL</button>
+    </div>
+  </div>
 
-      // Contador
-      var count = 0;
-      var countEl = document.getElementById('count');
-      document.getElementById('btnCount').addEventListener('click', function () {
-        count++;
-        countEl.textContent = count;
-      });
-      document.getElementById('btnReset').addEventListener('click', function () {
-        count = 0;
-        countEl.textContent = '0';
-      });
+  <p class="result-line" id="resultLine">Mostrando <b>14 ideias</b></p>
 
-      // Mensagens rotativas
-      var messages = [
-        'Olá! 👋 Toque em “Nova mensagem”.',
-        'Funcionou! O JavaScript está respondendo. 🎉',
-        'HTML, CSS e JavaScript: os três trabalhando juntos.',
-        'Essa página abre no celular e no computador.',
-        'Teste passado. Bora construir a próxima? 🚀',
-        'Oi de novo! Pode trocar a cor da caixa aqui do lado.'
-      ];
-      var msgIndex = 0;
-      var box = document.getElementById('greetingBox');
-      document.getElementById('btnGreeting').addEventListener('click', function () {
-        msgIndex = (msgIndex + 1) % messages.length;
-        box.textContent = messages[msgIndex];
-      });
+  <main class="grid" id="grid">
+    <!-- 1 -->
+    <a class="card" href="porta-treco-cachorro-e-gato.html" data-cat="organizador" data-search="porta treco cachorro gato organizador mesa pj 3d studio pj3dstudiors cachorrinho gatinho">
+      <div class="card-top c1"><span class="num">01</span><span class="cat">Organizador</span></div>
+      <div class="card-body"><h2>Porta Treco Cachorro e Gato</h2><p>Organizadores de mesa fofos em formato de cachorro e gato.</p><div class="creator"><span>Criadora de origem</span>PJ 3D Studio (@pj3dstudiors)</div><div class="open"><span>Abrir página</span><span>→</span></div></div>
+    </a>
+    <!-- 2 -->
+    <a class="card" href="casinha-porta-treco-e-calendario.html" data-cat="organizador" data-search="casinha porta treco calendario permanente canetas atelie crys arts ateliecrysarts casa">
+      <div class="card-top c2"><span class="num">02</span><span class="cat">Organizador</span></div>
+      <div class="card-body"><h2>Casinha Porta-Treco e Calendário</h2><p>Uma casinha que organiza canetas e também é calendário permanente.</p><div class="creator"><span>Criadora</span>Ateliê Crys Arts (@ateliecrysarts)</div><div class="open"><span>Abrir página</span><span>→</span></div></div>
+    </a>
+    <!-- 3 -->
+    <a class="card" href="balao-mesversario-do-bebe.html" data-cat="bebe" data-search="balao mesversario bebe mes a mes 1 ano awdrey bovo awdreybovo presentes menino menina">
+      <div class="card-top c3"><span class="num">03</span><span class="cat">Bebê</span></div>
+      <div class="card-body"><h2>Balão Mesversário do Bebê</h2><p>Um único balão para acompanhar o bebê mês a mês até 1 aninho.</p><div class="creator"><span>Criadora</span>Awdrey Bovo (@awdreybovo.presentes)</div><div class="open"><span>Abrir página</span><span>→</span></div></div>
+    </a>
+    <!-- 4 -->
+    <a class="card" href="cortador-circular-63-5-mm.html" data-cat="ferramenta" data-search="cortador circular 63 5 mm ferramenta papel foil pw dynamics makerworld circulo">
+      <div class="card-top c4"><span class="num">04</span><span class="cat">Ferramenta</span></div>
+      <div class="card-body"><h2>Cortador Circular 63,5 mm</h2><p>Ferramenta impressa em 3D para cortar círculos perfeitos de papel e foil.</p><div class="creator"><span>Criador</span>PW Dynamics (MakerWorld)</div><div class="open"><span>Abrir página</span><span>→</span></div></div>
+    </a>
+    <!-- 5 -->
+    <a class="card" href="corujinha-porta-canetas-para-professores.html" data-cat="escola organizador" data-search="corujinha porta canetas professores regua tesoura ana teodoro anateodorostudio escola professor">
+      <div class="card-top c5"><span class="num">05</span><span class="cat">Professores</span></div>
+      <div class="card-body"><h2>Corujinha Porta-Canetas para Professores</h2><p>Uma corujinha fofa para organizar canetas, régua e tesoura.</p><div class="creator"><span>Criadora</span>Ana Teodoro (@anateodorostudio)</div><div class="open"><span>Abrir página</span><span>→</span></div></div>
+    </a>
+    <!-- 6 -->
+    <a class="card" href="sagrada-familia-porta-velas.html" data-cat="natal religioso" data-search="sagrada familia porta velas presepio brilha escuro lunna waiser lunnawaiser natal jesus maria jose">
+      <div class="card-top c6"><span class="num">06</span><span class="cat">Natal • Religioso</span></div>
+      <div class="card-body"><h2>Sagrada Família Porta-Velas</h2><p>Presépio em 3D que também é porta-velas e brilha no escuro.</p><div class="creator"><span>Criadora</span>Lunna Waiser (@lunnawaiser)</div><div class="open"><span>Abrir página</span><span>→</span></div></div>
+    </a>
+    <!-- 7 -->
+    <a class="card" href="papai-noel-e-mamae-noel-de-borda.html" data-cat="natal" data-search="papai noel mamae noel borda prateleira bonequinhos lunna waiser lunnawaiser natal decoracao">
+      <div class="card-top c7"><span class="num">07</span><span class="cat">Natal</span></div>
+      <div class="card-body"><h2>Papai Noel e Mamãe Noel de Borda</h2><p>Bonequinhos minúsculos que sentam na beirada da prateleira.</p><div class="creator"><span>Criadora</span>Lunna Waiser (@lunnawaiser)</div><div class="open"><span>Abrir página</span><span>→</span></div></div>
+    </a>
+    <!-- 8 -->
+    <a class="card" href="jesus-viralizado-de-7-cm.html" data-cat="religioso" data-search="jesus viralizado 7 cm miniatura economico rapido lunna waiser lunnawaiser religioso">
+      <div class="card-top c8"><span class="num">08</span><span class="cat">Religioso</span></div>
+      <div class="card-body"><h2>Jesus Viralizado de 7 cm</h2><p>Um Jesus em miniatura de 7 cm, econômico e rápido de imprimir.</p><div class="creator"><span>Criadora</span>Lunna Waiser (@lunnawaiser)</div><div class="open"><span>Abrir página</span><span>→</span></div></div>
+    </a>
+    <!-- 9 -->
+    <a class="card" href="caixinha-papai-noel.html" data-cat="natal" data-search="caixinha papai noel bombons miudezas natal 2inspiradas caixa presente">
+      <div class="card-top c9"><span class="num">09</span><span class="cat">Natal</span></div>
+      <div class="card-body"><h2>Caixinha Papai Noel</h2><p>Uma caixinha em formato de Papai Noel para guardar bombons e miudezas.</p><div class="creator"><span>Criadoras</span>2inspiradas (@2inspiradas)</div><div class="open"><span>Abrir página</span><span>→</span></div></div>
+    </a>
+    <!-- 10 -->
+    <a class="card" href="catalogo-de-natal-casa-e-arte-3d.html" data-cat="natal" data-search="catalogo natal casa e arte 3d casaearte3d decorar presentear pecas natal">
+      <div class="card-top c10"><span class="num">10</span><span class="cat">Natal • Catálogo</span></div>
+      <div class="card-body"><h2>Catálogo de Natal Casa e Arte 3D</h2><p>Catálogo de peças de Natal em 3D para decorar e presentear.</p><div class="creator"><span>Criadora</span>Casa &amp; Arte 3D (@casaearte3d)</div><div class="open"><span>Abrir página</span><span>→</span></div></div>
+    </a>
+    <!-- 11 -->
+    <a class="card" href="ana-teodoro-atelie-arquivos-stl.html" data-cat="ferramenta" data-search="ana teodoro atelie arquivos stl loja online baixar imprimir arquivos digitais">
+      <div class="card-top c11"><span class="num">11</span><span class="cat">Arquivos STL</span></div>
+      <div class="card-body"><h2>Ana Teodoro Ateliê — Arquivos STL</h2><p>Loja online de arquivos digitais STL para baixar e imprimir.</p><div class="creator"><span>Criadora</span>Ana Teodoro Ateliê</div><div class="open"><span>Abrir página</span><span>→</span></div></div>
+    </a>
+    <!-- 12 -->
+    <a class="card" href="porta-retrato-lapis-abc.html" data-cat="escola bebe" data-search="porta retrato lapis abc formatura lembranca awdrey bovo awdreybovo escola foto">
+      <div class="card-top c12"><span class="num">12</span><span class="cat">Escola</span></div>
+      <div class="card-body"><h2>Porta-Retrato Lápis ABC</h2><p>Porta-retrato em formato de lápis, lembrança de formatura e ABC.</p><div class="creator"><span>Criadora</span>Awdrey Bovo (@awdreybovo.presentes)</div><div class="open"><span>Abrir página</span><span>→</span></div></div>
+    </a>
+    <!-- 13 -->
+    <a class="card" href="quebra-cabeca-letras-do-nome.html" data-cat="bebe escola" data-search="quebra cabeca letras nome crianca alfabetizacao af cute 3d afcute3d educativo infantil">
+      <div class="card-top c13"><span class="num">13</span><span class="cat">Educativo</span></div>
+      <div class="card-body"><h2>Quebra-Cabeça Letras do Nome</h2><p>Letras em formato de quebra-cabeça que formam o nome da criança, para alfabetização.</p><div class="creator"><span>Criadora</span>AF Cute 3D (@afcute3d)</div><div class="open"><span>Abrir página</span><span>→</span></div></div>
+    </a>
+    <!-- 14 -->
+    <a class="card" href="kit-escolar-de-geometria-personalizado.html" data-cat="escola" data-search="kit escolar geometria personalizado nome aluno volta aulas codigo impresso codigoimpresso regua esquadro">
+      <div class="card-top c14"><span class="num">14</span><span class="cat">Escola</span></div>
+      <div class="card-body"><h2>Kit Escolar de Geometria Personalizado</h2><p>Kit de geometria com o nome do aluno, para a volta às aulas.</p><div class="creator"><span>Criador</span>Código Impresso (@codigoimpresso)</div><div class="open"><span>Abrir página</span><span>→</span></div></div>
+    </a>
+  </main>
 
-      // Cores da caixa
-      var swatches = document.querySelectorAll('.swatch');
-      swatches.forEach(function (sw) {
-        sw.addEventListener('click', function () {
-          box.style.background = sw.getAttribute('data-color');
-          swatches.forEach(function (s) { s.setAttribute('aria-pressed', 'false'); });
-          sw.setAttribute('aria-pressed', 'true');
-        });
-      });
-    </script>
-  </body>
+  <div class="empty" id="empty">
+    <p style="font-size:28px;margin:0">🔍</p>
+    <h3 style="font-family:'Baloo 2';margin:8px 0 4px">Nenhuma ideia encontrada</h3>
+    <p style="color:var(--muted);margin:0">Tente outra palavra, como “Natal”, “escola” ou o nome de um criador.</p>
+    <button onclick="clearFilters()" style="margin-top:14px;background:var(--purple);color:#fff;border:none;padding:10px 18px;border-radius:999px;font-weight:900;cursor:pointer">Limpar busca</button>
+  </div>
+
+  <section class="how">
+    <div>
+      <h3>Como funciona este índice?</h3>
+      <p>Toda vez que uma ideia nova entra no repositório, ela ganha uma página própria e aparece aqui neste índice. Assim você clica só aqui e encontra tudo.</p>
+    </div>
+    <a class="insta" href="https://www.instagram.com/kellencortadorespersonalizados" target="_blank" rel="noopener">📷 @kellencortadorespersonalizados<br><small style="font-weight:700;opacity:.7">Ver no Instagram →</small></a>
+  </section>
+
+  <footer>
+    <p><strong>Ideias 3D — Kellen Cortadores Personalizados</strong></p>
+    <p>As ilustrações das páginas são próprias e inspiradas nas ideias originais — não são as fotos nem os arquivos originais dos criadores. Cada página traz o crédito e o link para o criador de origem.</p>
+    <p>Feito para guardar e organizar inspirações de impressão 3D. Siga no Instagram: <a href="https://www.instagram.com/kellencortadorespersonalizados" target="_blank" rel="noopener">@kellencortadorespersonalizados</a></p>
+  </footer>
+</div>
+
+<script>
+var searchEl=document.getElementById('search');
+var cards=Array.prototype.slice.call(document.querySelectorAll('.card'));
+var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+var activeFilter='all';
+function normalize(s){return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+function apply(){
+  var q=normalize(searchEl.value.trim());
+  var visible=0;
+  cards.forEach(function(card){
+    var cat=card.getAttribute('data-cat')||'';
+    var text=normalize(card.textContent+' '+(card.getAttribute('data-search')||''));
+    var okCat=(activeFilter==='all'||cat.indexOf(activeFilter)!==-1);
+    var okQ=(!q||text.indexOf(q)!==-1);
+    var show=okCat&&okQ;
+    card.classList.toggle('hidden',!show);
+    if(show) visible++;
+  });
+  document.getElementById('resultLine').innerHTML='Mostrando <b>'+visible+' '+(visible===1?'ideia':'ideias')+'</b>'+(activeFilter!=='all'||q?' para sua busca':' de 14 no total');
+  document.getElementById('empty').classList.toggle('show',visible===0);
+}
+chips.forEach(function(chip){
+  chip.addEventListener('click',function(){
+    chips.forEach(function(c){c.classList.remove('active')});
+    chip.classList.add('active');
+    activeFilter=chip.getAttribute('data-filter');
+    apply();
+  });
+});
+searchEl.addEventListener('input',apply);
+function clearFilters(){
+  searchEl.value=''; activeFilter='all';
+  chips.forEach(function(c){c.classList.toggle('active',c.getAttribute('data-filter')==='all')});
+  apply();
+}
+apply();
+</script>
+</body>
 </html>
