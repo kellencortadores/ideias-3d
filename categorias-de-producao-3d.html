@@ -1,0 +1,271 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Categorias de Produção 3D — Mapa de Quem Eu Sigo | Ideias 3D</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>:root{--bg:#fdf8ff;--card:#fff;--ink:#2e1a33;--muted:#6b5a70;--line:#efe3f3;--purple:#7c3aed;--pink:#ec4899}
+@media(prefers-color-scheme:dark){:root{--bg:#17101d;--card:#241a2e;--ink:#f8f0ff;--muted:#cbb8d6;--line:#3a2b47}}
+*{box-sizing:border-box}body{margin:0;font-family:Nunito,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:920px;margin:0 auto;padding:24px 18px 48px}a{color:var(--purple);font-weight:800;text-decoration:none}a:hover{text-decoration:underline}
+.hero{text-align:center}h1{font-family:"Baloo 2";font-size:clamp(30px,6vw,50px);line-height:1.05;margin:12px 0}
+.badge{display:inline-block;background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:800;color:var(--purple)}
+.hero svg{width:min(640px,100%);height:auto;border-radius:24px;margin:16px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;margin:16px 0}
+h2{font-family:"Baloo 2";margin:0 0 8px}p,li{color:var(--muted)}strong{color:var(--ink)}
+.stats{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:16px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 18px;text-align:center;min-width:140px}
+.stat b{font-family:"Baloo 2";font-size:26px;display:block;line-height:1.1}.stat span{font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px}
+.chip{border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:9px 15px;border-radius:999px;font-weight:800;font-size:14px;cursor:pointer;font-family:inherit;min-height:44px}
+.chip.active{background:var(--purple);color:#fff;border-color:var(--purple)}
+.result{font-size:14px;color:var(--muted);font-weight:700;margin:8px 2px}
+.grid{display:grid;gap:14px}@media(min-width:700px){.grid{grid-template-columns:1fr 1fr}}
+.cat-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;position:relative}
+.cat-head{display:flex;align-items:flex-start;gap:12px;margin-bottom:6px}
+.cat-num{font-family:"Baloo 2";font-size:26px;color:var(--pink);line-height:1}
+.cat-head h3{font-family:"Baloo 2";margin:0;font-size:19px;line-height:1.15}
+.group{font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.count{margin-left:auto;text-align:right;font-family:"Baloo 2";font-size:22px;line-height:1;white-space:nowrap}
+.count small{display:block;font-family:Nunito;font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase}
+.cat-card p{margin:7px 0;font-size:15px}.note{color:var(--muted);font-size:13px}
+.idea{background:#f3e8ff;border-radius:12px;padding:9px 12px}
+@media(prefers-color-scheme:dark){.idea{background:#352447}}
+.tag{display:inline-block;border-radius:999px;padding:3px 11px;font-size:12px;font-weight:900;margin-top:4px}
+.tag.sat{background:#fee2e2;color:#991b1b}.tag.pouco{background:#dcfce7;color:#166534}
+.hidden{display:none!important}
+footer{text-align:center;color:var(--muted);font-size:14px;margin-top:28px}</style></head><body><div class="wrap">
+<header class="hero"><span class="badge">🗂️ NEGÓCIO • MAPA DE CATEGORIAS • PESQUISA</span>
+<h1>O que produz<br>quem eu sigo</h1>
+<p>Pente fino nos perfis seguidos por <strong>@kellencortadorespersonalizados</strong> (16/12/2026, só leitura pública), agrupados em <strong>24 categorias de produção</strong> — pra escolher onde criar STL original, inspirado no tipo de produto, sem copiar design de ninguém.</p>
+<svg viewBox="0 0 640 300" role="img" aria-label="Ilustração própria: barras das maiores categorias" xmlns="http://www.w3.org/2000/svg">
+<rect width="640" height="300" rx="24" fill="#f3e8ff"/>
+<text x="32" y="44" font-family="Baloo 2,sans-serif" font-size="24" font-weight="800" fill="#2e1a33">Quem eu sigo, por categoria</text>
+<g font-family="Nunito,sans-serif" font-size="15" font-weight="700" fill="#2e1a33">
+<text x="32" y="86">Biscoitos decorados</text><rect x="32" y="94" width="520" height="20" rx="10" fill="#ec4899"/><text x="562" y="110">672</text>
+<text x="32" y="138">Amanteigados</text><rect x="32" y="146" width="256" height="20" rx="10" fill="#7c3aed"/><text x="298" y="162">330</text>
+<text x="32" y="190">Personalizados geral</text><rect x="32" y="198" width="95" height="20" rx="10" fill="#f59e0b"/><text x="137" y="214">122</text>
+<text x="32" y="242">Cortadores/carimbos</text><rect x="32" y="250" width="14" height="20" rx="7" fill="#0d9488"/><text x="56" y="266">16 — concorrência direta pequena</text>
+</g></svg>
+<div class="stats">
+<div class="stat"><b>2.676</b><span>perfis seguidos</span></div>
+<div class="stat"><b>~1.571</b><span>confeitaria (58,7%)</span></div>
+<div class="stat"><b>395</b><span>3D/maker (14,8%)</span></div>
+<div class="stat"><b>24</b><span>categorias</span></div>
+</div></header>
+
+<section class="card"><h2>Visão geral</h2>
+<p>A maior parte de quem eu sigo é a <strong>clientela</strong>: confeitaria e biscoitos (~1.571 perfis, 58,7%). O grupo <strong>3D/maker soma 395 perfis (14,8%)</strong> — concorrência, referência e fornecedores. Completam o mapa design/logo/ilustração (81) e o restante (marketing, notícias, pessoal; 229 sem tema identificável). Cada perfil entrou em até 2 categorias, por isso a soma das categorias passa do total de perfis únicos. Categorias marcadas com * são subcontadas na bio e aparecem mais nos posts.</p></section>
+
+<div class="filters" id="filters">
+<button class="chip active" data-filter="all">Todas as 24</button>
+<button class="chip" data-filter="maker">🖨️ Maker / 3D (18)</button>
+<button class="chip" data-filter="conf">🍪 Confeitaria (6)</button>
+<button class="chip" data-filter="pouco">🌱 Pouco explorado</button>
+<button class="chip" data-filter="saturado">🔥 Saturado</button>
+</div>
+<p class="result" id="resultLine"></p>
+<main class="grid" id="grid">
+<article class="cat-card" data-group="maker" data-tag="saturado">
+<div class="cat-head"><span class="cat-num">01</span><div><h3>Presentes / personalizados geral</h3><span class="group">Maker / 3D</span></div><span class="count">122<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Peça sob encomenda sem nicho declarado — “sua ideia vira peça”.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/lapida.3d" target="_blank" rel="noopener">@lapida.3d</a> · <a href="https://instagram.com/pj3dstudiors" target="_blank" rel="noopener">@pj3dstudiors</a> · <a href="https://instagram.com/afcute3d" target="_blank" rel="noopener">@afcute3d</a></p>
+<p><strong>Sinal de demanda:</strong> Maior grupo maker; quem posta catálogo sazonal destoa dos demais.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Linha pronta-entrega com nome trocável (placa paramétrica).</p>
+<span class="tag sat">Saturado</span></article>
+<article class="cat-card" data-group="maker" data-tag="saturado">
+<div class="cat-head"><span class="cat-num">02</span><div><h3>Cursos / conteúdo maker</h3><span class="group">Maker / 3D</span></div><span class="count">64<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Dicas de impressão, farm de impressoras, “viva de 3D”.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/profandrevieira" target="_blank" rel="noopener">@profandrevieira</a> <span class="note">(~104 mil seg.)</span> · <a href="https://instagram.com/codigoimpresso" target="_blank" rel="noopener">@codigoimpresso</a></p>
+<p><strong>Sinal de demanda:</strong> Maior audiência da lista.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Conteúdo curto do saber próprio: espessura de carimbo, encaixes.</p>
+<span class="tag sat">Saturado</span></article>
+<article class="cat-card" data-group="maker" data-tag="saturado">
+<div class="cat-head"><span class="cat-num">03</span><div><h3>Decoração e casa</h3><span class="group">Maker / 3D</span></div><span class="count">61<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Decorativo, nomes em 3D, itens de Natal.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/casaearte3d" target="_blank" rel="noopener">@casaearte3d</a> · <a href="https://instagram.com/crialuzimpressao3d" target="_blank" rel="noopener">@crialuzimpressao3d</a></p>
+<p><strong>Sinal de demanda:</strong> Catálogo de Natal lançado desde outubro.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Enfeite de árvore com nome da família.</p>
+<span class="tag sat">Saturado</span></article>
+<article class="cat-card" data-group="maker" data-tag="">
+<div class="cat-head"><span class="cat-num">04</span><div><h3>Festas e lembrancinhas</h3><span class="group">Maker / 3D</span></div><span class="count">39<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Bandejas temáticas, topos de bolo, mini festa.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/jonas3dfesta" target="_blank" rel="noopener">@jonas3dfesta</a></p>
+<p><strong>Sinal de demanda:</strong> Bandejas com 344–450 curtidas por post.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Número de aniversário 3D com base e nome.</p>
+</article>
+<article class="cat-card" data-group="maker" data-tag="">
+<div class="cat-head"><span class="cat-num">05</span><div><h3>Impressoras / filamentos / lojas</h3><span class="group">Maker / 3D</span></div><span class="count">37<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Revenda de impressoras, filamentos e insumos.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/3dreamproject" target="_blank" rel="noopener">@3dreamproject</a> · <a href="https://instagram.com/bambulab_br" target="_blank" rel="noopener">@bambulab_br</a></p>
+<p><strong>Sinal de demanda:</strong> Fornecedores, inclusive regionais no Vale.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Usar como fornecedor — não é categoria pra produzir.</p>
+</article>
+<article class="cat-card" data-group="maker" data-tag="">
+<div class="cat-head"><span class="cat-num">06</span><div><h3>Brinquedos / colecionáveis</h3><span class="group">Maker / 3D</span></div><span class="count">33<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Articulados, sensoriais, miniaturas.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/dioguinho3d" target="_blank" rel="noopener">@dioguinho3d</a> · <a href="https://instagram.com/gueltoy" target="_blank" rel="noopener">@gueltoy</a></p>
+<p><strong>Sinal de demanda:</strong> Atacado/revenda e sazonal infantil.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Bichinho articulado de desenho próprio.</p>
+</article>
+<article class="cat-card" data-group="maker" data-tag="">
+<div class="cat-head"><span class="cat-num">07</span><div><h3>Logomarca / brindes / empresas</h3><span class="group">Maker / 3D</span></div><span class="count">33<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Brinde corporativo, chaveiro NFC, troféu.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/primeart3d" target="_blank" rel="noopener">@primeart3d</a> <span class="note">(16,4 mil seg.)</span> · <a href="https://instagram.com/tp.studio.br" target="_blank" rel="noopener">@tp.studio.br</a></p>
+<p><strong>Sinal de demanda:</strong> Laser aparece como complemento da impressão.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Placa Pix com QR em relevo + logo do cliente.</p>
+</article>
+<article class="cat-card" data-group="maker" data-tag="pouco">
+<div class="cat-head"><span class="cat-num">08</span><div><h3>Escolar e papelaria</h3><span class="group">Maker / 3D</span></div><span class="count">27<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Ponteira de lápis com nome, papelaria, embalagem.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/sougm3d" target="_blank" rel="noopener">@sougm3d</a> <span class="note">(58,9 mil seg.; “+30 mil ponteiras”)</span> · <a href="https://instagram.com/ateliecrysarts" target="_blank" rel="noopener">@ateliecrysarts</a></p>
+<p><strong>Sinal de demanda:</strong> Volta às aulas da Lápida: 1.861 curtidas (mediana do perfil: 68).</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Ponteira com nome e porta-lápis com nome.</p>
+<span class="tag pouco">Pouco explorado</span></article>
+<article class="cat-card" data-group="maker" data-tag="">
+<div class="cat-head"><span class="cat-num">09</span><div><h3>Arquivos digitais / STL</h3><span class="group">Maker / 3D</span></div><span class="count">22<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> STL autoral com licença comercial.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/anateodorostudio" target="_blank" rel="noopener">@anateodorostudio</a> <span class="note">(69,7 mil seg.; mediana 489 curtidas)</span></p>
+<p><strong>Sinal de demanda:</strong> Engajamento mais forte entre vendedores.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Pacote de STL de cortadores genéricos desenhados do zero.</p>
+</article>
+<article class="cat-card" data-group="maker" data-tag="pouco">
+<div class="cat-head"><span class="cat-num">10</span><div><h3>Cortadores / carimbos / ejetores</h3><span class="group">Maker / 3D</span></div><span class="count">16<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Concorrência direta + ejetor de brigadeiro.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/teco3dcriativo" target="_blank" rel="noopener">@teco3dcriativo</a> · <a href="https://instagram.com/gourmella" target="_blank" rel="noopener">@gourmella</a> · <a href="https://instagram.com/printart_atelie" target="_blank" rel="noopener">@printart_atelie</a></p>
+<p><strong>Sinal de demanda:</strong> Pequena na lista; metade é ex-confeiteira.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Kit ejetor + carimbo combinando, rolo de textura.</p>
+<span class="tag pouco">Pouco explorado</span></article>
+<article class="cat-card" data-group="maker" data-tag="">
+<div class="cat-head"><span class="cat-num">11</span><div><h3>Ferramentas / acessórios / insumos</h3><span class="group">Maker / 3D</span></div><span class="count">12<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Manutenção, calculadora de custo, acessórios.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/facio3d" target="_blank" rel="noopener">@facio3d</a> · <a href="https://instagram.com/sarti_store" target="_blank" rel="noopener">@sarti_store</a> <span class="note">(São José dos Campos)</span></p>
+<p><strong>Sinal de demanda:</strong> Fornecedor local a partir de R$ 10.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Organizador de bancada e gabarito de teste.</p>
+</article>
+<article class="cat-card" data-group="maker" data-tag="">
+<div class="cat-head"><span class="cat-num">12</span><div><h3>Cozinha / utilidades</h3><span class="group">Maker / 3D</span></div><span class="count">11<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Utilidade genérica pra casa e cozinha.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/noma_studio3d" target="_blank" rel="noopener">@noma_studio3d</a></p>
+<p><strong>Sinal de demanda:</strong> Engaja pouco sem personalização.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Descanso de copo com nome ou inicial.</p>
+</article>
+<article class="cat-card" data-group="maker" data-tag="pouco">
+<div class="cat-head"><span class="cat-num">13</span><div><h3>Organizadores / porta-treco</h3><span class="group">Maker / 3D</span></div><span class="count">10<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Bandejas, caixas, suportes, porta-treco.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/moldandosonhos.3d" target="_blank" rel="noopener">@moldandosonhos.3d</a> · <a href="https://instagram.com/loofiadesign" target="_blank" rel="noopener">@loofiadesign</a></p>
+<p><strong>Sinal de demanda:</strong> Subcontado: muita coisa aparece dentro do “geral”.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Porta-treco com divisórias removíveis + nome.</p>
+<span class="tag pouco">Pouco explorado</span></article>
+<article class="cat-card" data-group="maker" data-tag="pouco">
+<div class="cat-head"><span class="cat-num">14</span><div><h3>Chaveiros / porta-chaves</h3><span class="group">Maker / 3D</span></div><span class="count">8<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Chaveiro com nome/logo, chaveiro clicker.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/lembrancaem3d" target="_blank" rel="noopener">@lembrancaem3d</a> · <a href="https://instagram.com/ats3d_" target="_blank" rel="noopener">@ats3d_</a></p>
+<p><strong>Sinal de demanda:</strong> Volume, atacado e brinde.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Chaveiro-clicker com nome em relevo.</p>
+<span class="tag pouco">Pouco explorado</span></article>
+<article class="cat-card" data-group="maker" data-tag="pouco">
+<div class="cat-head"><span class="cat-num">15</span><div><h3>Religiosos</h3><span class="group">Maker / 3D</span></div><span class="count">7<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Arte sacra, batizado e eucaristia.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/pequenoanjo3d" target="_blank" rel="noopener">@pequenoanjo3d</a> · <a href="https://instagram.com/ateliefeitocomfe" target="_blank" rel="noopener">@ateliefeitocomfe</a></p>
+<p><strong>Sinal de demanda:</strong> Kit religioso de Natal: 1.025 curtidas e 221 comentários.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Presépio de silhuetas em camadas; lembrancinha de batizado.</p>
+<span class="tag pouco">Pouco explorado</span></article>
+<article class="cat-card" data-group="maker" data-tag="pouco">
+<div class="cat-head"><span class="cat-num">16</span><div><h3>Pet</h3><span class="group">Maker / 3D</span></div><span class="count">2*<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Comedouro, kit pet, plaquinha de identificação.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/mandapersonalizados3d" target="_blank" rel="noopener">@mandapersonalizados3d</a> · <a href="https://instagram.com/geek.decoracao" target="_blank" rel="noopener">@geek.decoracao</a></p>
+<p><strong>Sinal de demanda:</strong> *Subcontado na bio; nos posts a linha pet é ativa.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Comedouro elevado com nome e plaquinha ID.</p>
+<span class="tag pouco">Pouco explorado</span></article>
+<article class="cat-card" data-group="maker" data-tag="pouco">
+<div class="cat-head"><span class="cat-num">17</span><div><h3>Vasos / plantas</h3><span class="group">Maker / 3D</span></div><span class="count">2*<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Cerâmica e plantadeiras.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/vasoshorizonte" target="_blank" rel="noopener">@vasoshorizonte</a></p>
+<p><strong>Sinal de demanda:</strong> Coadjuvante da decoração.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Cachepô geométrico com pratinho.</p>
+<span class="tag pouco">Pouco explorado</span></article>
+<article class="cat-card" data-group="maker" data-tag="pouco">
+<div class="cat-head"><span class="cat-num">18</span><div><h3>Luminárias</h3><span class="group">Maker / 3D</span></div><span class="count">1*<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Luminária 3D personalizada.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/thenotemptybox" target="_blank" rel="noopener">@thenotemptybox</a></p>
+<p><strong>Sinal de demanda:</strong> *Nos posts é forte: luminária de Natal com 785 curtidas.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Luminária com nome vazado pra LED.</p>
+<span class="tag pouco">Pouco explorado</span></article>
+<article class="cat-card" data-group="conf" data-tag="">
+<div class="cat-head"><span class="cat-num">19</span><div><h3>Biscoitos decorados (glacê)</h3><span class="group">Confeitaria (clientela)</span></div><span class="count">672<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Biscoito decorado pra festa, presente e empresa.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/biscoiteria_sp" target="_blank" rel="noopener">@biscoiteria_sp</a> · <a href="https://instagram.com/joycookieoficial" target="_blank" rel="noopener">@joycookieoficial</a> <span class="note">(São José dos Campos)</span></p>
+<p><strong>Sinal de demanda:</strong> Cliente direta; 44 citam atendimento corporativo.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Kit cortador + carimbo atemporal pronta-entrega; logo.</p>
+</article>
+<article class="cat-card" data-group="conf" data-tag="">
+<div class="cat-head"><span class="cat-num">20</span><div><h3>Amanteigados / carimbados</h3><span class="group">Confeitaria (clientela)</span></div><span class="count">330<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Lembrancinha carimbada, produção em volume.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/_cookiesdacasa" target="_blank" rel="noopener">@_cookiesdacasa</a></p>
+<p><strong>Sinal de demanda:</strong> Natal esgotado em dezembro; grupo do carimbo.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Carimbo de frase/logo padronizado e mini kits.</p>
+</article>
+<article class="cat-card" data-group="conf" data-tag="">
+<div class="cat-head"><span class="cat-num">21</span><div><h3>Bolos / cake design</h3><span class="group">Confeitaria (clientela)</span></div><span class="count">195<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Bolo personalizado.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/maribueno.confeitariaafetiva" target="_blank" rel="noopener">@maribueno.confeitariaafetiva</a> <span class="note">(São José dos Campos)</span></p>
+<p><strong>Sinal de demanda:</strong> Em São José dos Campos são 20 perfis.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Topo 3D com nome/número e aplique.</p>
+</article>
+<article class="cat-card" data-group="conf" data-tag="">
+<div class="cat-head"><span class="cat-num">22</span><div><h3>Doces finos / brigadeiro / bem-casado</h3><span class="group">Confeitaria (clientela)</span></div><span class="count">154<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Doce de festa e casamento.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/bemcasadosmariza" target="_blank" rel="noopener">@bemcasadosmariza</a> <span class="note">(São José dos Campos)</span></p>
+<p><strong>Sinal de demanda:</strong> Maior grupo em SJC (27); agenda já pra 2027.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Carimbo de monograma e kit casamento.</p>
+</article>
+<article class="cat-card" data-group="conf" data-tag="">
+<div class="cat-head"><span class="cat-num">23</span><div><h3>Doceria geral + chocolates</h3><span class="group">Confeitaria (clientela)</span></div><span class="count">117 + 72<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Mix sob encomenda; pão de mel e alfajor.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/caramelina_patisserie" target="_blank" rel="noopener">@caramelina_patisserie</a> · <a href="https://instagram.com/alfajorvale" target="_blank" rel="noopener">@alfajorvale</a> <span class="note">(São José dos Campos)</span></p>
+<p><strong>Sinal de demanda:</strong> Páscoa é o pico do ano.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Cortador de pão de mel e carimbo de logo pra chocolate.</p>
+</article>
+<article class="cat-card" data-group="conf" data-tag="">
+<div class="cat-head"><span class="cat-num">24</span><div><h3>Cursos de confeitaria + insumos/papelaria</h3><span class="group">Confeitaria (clientela)</span></div><span class="count">82 + 16 + 13<small>perfis</small></span></div>
+<p><strong>O que produzem:</strong> Ensina confeitaria; fornece embalagem e tag.</p>
+<p><strong>Exemplos:</strong> <a href="https://instagram.com/confeitei.academy" target="_blank" rel="noopener">@confeitei.academy</a> <span class="note">(+15 mil alunos)</span> · <a href="https://instagram.com/bwbembalagens" target="_blank" rel="noopener">@bwbembalagens</a> · <a href="https://instagram.com/gramaturapersonalizados" target="_blank" rel="noopener">@gramaturapersonalizados</a></p>
+<p><strong>Sinal de demanda:</strong> Ditam o calendário: Páscoa lançada em dez, Natal em out.</p>
+<p class="idea"><strong>💡 STL original pra criar:</strong> Kit pra aluna via professora; lançar tema 2 meses antes.</p>
+</article>
+</main>
+
+<section class="card"><h2>Saturado × pouco explorado</h2>
+<p><strong>Saturado:</strong> personalizados “geral” sem nicho (122 perfis — todo mundo faz “sua ideia vira peça”), decoração de Natal genérica e conteúdo maker “viva de 3D”. Biscoito decorado como produto final também é disputado (672 cookiers), mas isso é clientela, não concorrência.</p>
+<p><strong>Pouco explorado:</strong> cortadores/carimbos (só 16 — a concorrência direta é pequena), organizadores/porta-treco declarados (10), chaveiros (8), religiosos (7, mas com posts fortes), pet, luminárias e vasos (quase ninguém declara, aparecem bem nos posts) e escolar (27, com os maiores picos de demanda da amostra).</p></section>
+
+<section class="card"><h2>Onde está a brecha</h2>
+<ul>
+<li><strong>A cliente já está na lista:</strong> 988 perfis de biscoito (decorado + amanteigado). O gargalo não é audiência, é oferta no timing: tema sazonal ~2 meses antes (Natal em outubro, Páscoa em janeiro/fevereiro — a indústria já lançou Páscoa 2027 em 16/12) e atemporal o ano todo (tags, flores, religiosos, logo).</li>
+<li><strong>Kit de ferramentas, não só cortador:</strong> ejetor de brigadeiro, estêncil, papelaria e organizador de bancada vivem ao redor da cookier — STLs originais naturais pra desenhar.</li>
+<li><strong>Escolar com nome</strong> casa com as mães da base: ponteira, chaveiro de mochila, porta-lápis, com teste local em São José dos Campos sem frete.</li>
+<li><strong>Porta-treco/organizador com nome</strong> é categoria declarada por poucos, e personalização com nome é o fio dos posts mais fortes.</li>
+<li><strong>Religioso e pet</strong> são nichos pequenos com demanda desproporcional nos posts e pouca oferta declarada.</li>
+<li><strong>STL autoral com licença</strong> é o modelo de maior audiência entre vendedores: arquivo desenhado do zero escala sem imprimir.</li>
+<li><strong>São José dos Campos:</strong> a vizinhança é bolo/doce fino (47 de 71 perfis locais de confeitaria), não cookier — topo, aplique e monograma sem frete são a brecha local.</li>
+</ul>
+<p><em>Limitações: classificação pela bio (122 maker têm bio genérica e nichos reais ficam subcontados); amostra de posts de 25 perfis por variedade, não aleatória; engajamento não é venda — encomenda fecha na conversa privada e a mediana de perfil pequeno é de 5–30 curtidas.</em></p></section>
+
+<footer><p><strong>Ideias 3D — Kellen Cortadores Personalizados</strong></p>
+<p>Pesquisa de mercado com crédito e links aos perfis citados. Ilustração própria. <a href="index.html">← Voltar ao índice</a> · <a href="https://www.instagram.com/kellencortadorespersonalizados" target="_blank" rel="noopener">@kellencortadorespersonalizados</a></p></footer>
+</div>
+<script>
+var cards=Array.prototype.slice.call(document.querySelectorAll('.cat-card'));
+var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+function apply(f){
+  var visible=0;
+  cards.forEach(function(c){
+    var show=(f==='all'||c.getAttribute('data-group')===f||c.getAttribute('data-tag')===f);
+    c.classList.toggle('hidden',!show); if(show)visible++;
+  });
+  document.getElementById('resultLine').textContent='Mostrando '+visible+' de 24 categorias';
+}
+chips.forEach(function(chip){chip.addEventListener('click',function(){
+  chips.forEach(function(c){c.classList.remove('active')});
+  chip.classList.add('active'); apply(chip.getAttribute('data-filter'));
+})});
+apply('all');
+</script></body></html>
