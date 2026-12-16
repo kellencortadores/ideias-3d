@@ -93,8 +93,8 @@ footer a{color:var(--purple);font-weight:800}
     <h1>Ideias 3D<br><span>guardadas com carinho</span></h1>
     <p>Aqui estão <strong>todas as ideias de impressão 3D</strong> guardadas. É só clicar em uma para abrir a página dela e ver os detalhes, a inspiração e quem criou.</p>
     <div class="stats">
-      <div class="stat"><b id="totalCount">15</b><span>ideias</span></div>
-      <div class="stat"><b>12</b><span>criadores</span></div>
+      <div class="stat"><b id="totalCount">17</b><span>ideias</span></div>
+      <div class="stat"><b>13</b><span>criadores</span></div>
       <div class="stat"><b>1</b><span>índice só</span></div>
     </div>
   </header>
@@ -116,7 +116,7 @@ footer a{color:var(--purple);font-weight:800}
     </div>
   </div>
 
-  <p class="result-line" id="resultLine">Mostrando <b>16 ideias</b></p>
+  <p class="result-line" id="resultLine">Mostrando <b>17 ideias</b></p>
 
   <main class="grid" id="grid">
     <!-- 1 -->
@@ -197,6 +197,10 @@ footer a{color:var(--purple);font-weight:800}
       <div class="card-top c5"><span class="num">16</span><span class="cat">Negócio</span></div>
       <div class="card-body"><h2>Empreender com Impressão 3D em Casa</h2><p>Reportagem do Hoje em Dia: duas amigas, divisão operação × conteúdo e renda complementar com 3D em menos de cinco meses.</p><div class="creator"><span>Fonte</span>Hoje em Dia (@hojeemdia)</div><div class="open"><span>Abrir página</span><span>→</span></div></div>
     </a>
+    <a class="card" href="dica-bambu-studio-facio-3d.html" data-cat="ferramenta negocio" data-search="dica melhorar impressao 3d bambu studio facio 3d facio3d calculadora custo 3mf orcamento preco peca ferramenta">
+      <div class="card-top c8"><span class="num">17</span><span class="cat">💡 Dica 3D</span></div>
+      <div class="card-body"><h2>Dica para Melhorar a Impressão 3D: Bambu Studio + Facio 3D</h2><p>Calculadora de custos a partir do arquivo 3MF para orçar peças com mais segurança, a partir de uma opção do Bambu Studio.</p><div class="creator"><span>Fonte da dica</span>Facio 3D (@facio3d)</div><div class="open"><span>Abrir página</span><span>→</span></div></div>
+    </a>
   </main>
 
   <div class="empty" id="empty">
@@ -239,7 +243,7 @@ function apply(){
     card.classList.toggle('hidden',!show);
     if(show) visible++;
   });
-  document.getElementById('resultLine').innerHTML='Mostrando <b>'+visible+' '+(visible===1?'ideia':'ideias')+'</b>'+(activeFilter!=='all'||q?' para sua busca':' de 14 no total');
+  document.getElementById('resultLine').innerHTML='Mostrando <b>'+visible+' '+(visible===1?'ideia':'ideias')+'</b>'+(activeFilter!=='all'||q?' para sua busca':' de 17 no total');
   document.getElementById('empty').classList.toggle('show',visible===0);
 }
 chips.forEach(function(chip){
