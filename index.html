@@ -93,7 +93,7 @@ footer a{color:var(--purple);font-weight:800}
     <h1>Ideias 3D<br><span>guardadas com carinho</span></h1>
     <p>Aqui estão <strong>todas as ideias de impressão 3D</strong> guardadas. É só clicar em uma para abrir a página dela e ver os detalhes, a inspiração e quem criou.</p>
     <div class="stats">
-      <div class="stat"><b id="totalCount">24</b><span>ideias</span></div>
+      <div class="stat"><b id="totalCount">25</b><span>ideias</span></div>
       <div class="stat"><b>14</b><span>criadores</span></div>
       <div class="stat"><b>1</b><span>índice só</span></div>
     </div>
@@ -116,7 +116,7 @@ footer a{color:var(--purple);font-weight:800}
     </div>
   </div>
 
-  <p class="result-line" id="resultLine">Mostrando <b>24 ideias</b></p>
+  <p class="result-line" id="resultLine">Mostrando <b>25 ideias</b></p>
 
   <main class="grid" id="grid">
     <!-- 1 -->
@@ -235,6 +235,11 @@ footer a{color:var(--purple);font-weight:800}
       <div class="card-top c5"><span class="num">24</span><span class="cat">Escola • Didático</span></div>
       <div class="card-body"><h2>Brinquedos Didáticos em Impressão 3D</h2><p>Quebra-cabeça de encaixe sob encomenda no tema que a criança ama — formato que conversa com mães, professoras e o material escolar personalizado.</p><div class="creator"><span>Criadora de origem</span>Hunter Lab (@hunterlab3d)</div><div class="open"><span>Abrir página</span><span>→</span></div></div>
     </a>
+    <!-- 25 -->
+    <a class="card" href="pegboard-modular-organizador.html" data-cat="organizador" data-search="pegboard modular painel organizador hunter lab bancada ganchos potinhos suporte cortadores atelie confeitaria artesanato costura">
+      <div class="card-top c3"><span class="num">25</span><span class="cat">Organizadores • Painel Modular</span></div>
+      <div class="card-body"><h2>Pegboard Modular Organizador</h2><p>Painel organizador modular da Hunter Lab pra transformar o cantinho em espaço funcional — sistema que cresce com módulos e venda recorrente.</p><div class="creator"><span>Crédito</span>@hunterlab3d</div><div class="open"><span>Abrir página</span><span>→</span></div></div>
+    </a>
   </main>
 
   <div class="empty" id="empty">
@@ -277,7 +282,7 @@ function apply(){
     card.classList.toggle('hidden',!show);
     if(show) visible++;
   });
-  document.getElementById('resultLine').innerHTML='Mostrando <b>'+visible+' '+(visible===1?'ideia':'ideias')+'</b>'+(activeFilter!=='all'||q?' para sua busca':' de 24 no total');
+  document.getElementById('resultLine').innerHTML='Mostrando <b>'+visible+' '+(visible===1?'ideia':'ideias')+'</b>'+(activeFilter!=='all'||q?' para sua busca':' de 25 no total');
   document.getElementById('empty').classList.toggle('show',visible===0);
 }
 chips.forEach(function(chip){
